@@ -31,6 +31,7 @@
       header.menu-open .menu-button span:nth-child(2) { opacity:0; }
       header.menu-open .menu-button span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
     }
+    @media (max-width:380px) { .logo { font-size:1rem; gap:.45rem; } .logo img { width:46px; height:46px; } .container { width:94%; } }
   </style>
 </head>
 <body>
@@ -50,7 +51,8 @@
     const header = document.getElementById('site-header');
     const button = document.querySelector('.menu-button');
     function setFrameHeight(open) {
-      if (window.matchMedia('(max-width: 760px)').matches && window.frameElement) window.frameElement.style.height = open ? '344px' : '84px';
+      if (!window.frameElement) return;
+      window.frameElement.style.height = window.matchMedia('(max-width: 760px)').matches ? (open ? '344px' : '84px') : '';
     }
     button.addEventListener('click', () => {
       const open = header.classList.toggle('menu-open');
