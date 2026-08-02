@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>اتصل بنا | LANA.abaya</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+:root{
+--black:#111111;
+--burgundy:#6d1024;
+--burgundy2:#9d2343;
+--beige:#efe5d7;
+--white:#ffffff;
+}
+
+body{
+background:#f8f6f3;
+}
+
+/*================ HEADER ================*/
+
+header{
+
+background:linear-gradient(135deg,var(--black),var(--burgundy),var(--burgundy2));
+
+padding:18px 0;
+
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.container{
+
+width:95%;
+max-width:1400px;
+margin:auto;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.logo{
+
+width:80px;
+height:80px;
+
+border-radius:50%;
+overflow:hidden;
+
+border:4px solid var(--beige);
+
+background:#fff;
+
+}
+
+.logo img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+nav{
+
+display:flex;
+gap:30px;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:var(--beige);
+
+}
+
+/*================ TITLE ================*/
+
+.hero{
+
+padding:80px 20px;
+text-align:center;
+
+background:linear-gradient(135deg,#fff,#efe5d7);
+
+}
+
+.hero h1{
+
+font-size:45px;
+color:var(--burgundy);
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:20px;
+color:#444;
+
+}
+
+/*================ FORM ================*/
+
+.contact{
+
+max-width:900px;
+margin:50px auto;
+
+background:white;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.row{
+
+display:flex;
+gap:20px;
+
+margin-bottom:20px;
+
+}
+
+.row input{
+
+flex:1;
+
+}
+
+input,
+textarea{
+
+width:100%;
+
+padding:15px;
+
+border:2px solid #ddd;
+
+border-radius:12px;
+
+font-size:17px;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+input:focus,
+textarea:focus{
+
+border-color:var(--burgundy);
+
+}
+
+textarea{
+
+resize:none;
+
+height:170px;
+
+}
+
+button{
+
+margin-top:20px;
+
+width:100%;
+
+padding:18px;
+
+font-size:19px;
+
+background:linear-gradient(135deg,var(--burgundy),var(--burgundy2));
+
+color:white;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+}
+
+/*================ INFO ================*/
+
+.info{
+
+margin-top:45px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+}
+
+.card{
+
+background:#efe5d7;
+
+padding:25px;
+
+border-radius:15px;
+
+text-align:center;
+
+}
+
+.card h3{
+
+margin-bottom:12px;
+color:var(--burgundy);
+
+}
+
+footer{
+
+margin-top:70px;
+
+padding:25px;
+
+text-align:center;
+
+background:#111;
+
+color:white;
+
+}
+
+@media(max-width:700px){
+
+.row{
+
+flex-direction:column;
+
+}
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<div class="logo">
+<img src="media/lana abaya.jpeg">
+</div>
+
+<nav>
+
+<a href="index.html">الرئيسية</a>
+
+<a href="#">العبايات</a>
+
+<a href="#">العروض</a>
+
+<a href="#">من نحن</a>
+
+<a href="contact.html">اتصل بنا</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<h1>يسعدنا تواصلك</h1>
+
+<p>
+إذا كان لديك أي استفسار أو طلب خاص بالعبايات، فنحن هنا لخدمتك بكل سرور.
+</p>
+
+</section>
+
+<section class="contact">
+
+<form>
+
+<div class="row">
+
+<input type="text" placeholder="الاسم الكامل">
+
+<input type="email" placeholder="البريد الإلكتروني">
+
+</div>
+
+<input type="text" placeholder="عنوان الرسالة">
+
+<br><br>
+
+<textarea placeholder="اكتب رسالتك هنا..."></textarea>
+
+<button>إرسال الرسالة</button>
+
+</form>
+
+<div class="info">
+
+<div class="card">
+
+<h3>الهاتف</h3>
+
+<p>05xxxxxxxx</p>
+
+</div>
+
+<div class="card">
+
+<h3>البريد الإلكتروني</h3>
+
+<p>info@lanaabaya.com</p>
+
+</div>
+
+<div class="card">
+
+<h3>أوقات العمل</h3>
+
+<p>يوميًا من 10 صباحًا حتى 10 مساءً</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© جميع الحقوق محفوظة LANA.abaya
+
+</footer>
+
+</body>
+
+</html>

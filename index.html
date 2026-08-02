@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LANA.abaya - عبايات راقية بتصاميم سعودية عصرية.">
+  <title>LANA.abaya | عبايات راقية</title>
+  <style>
+    :root { --ink:#171214; --wine:#6d1024; --wine-light:#9d2343; --sand:#efe5d7; --paper:#faf7f2; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:Tahoma, Arial, sans-serif; }
+    iframe { display:block; width:100%; border:0; }
+    .header-frame { height:112px; }
+    .footer-frame { height:305px; }
+    .hero { min-height:calc(100vh - 112px); display:grid; grid-template-columns:minmax(0,1fr) minmax(280px,420px); align-items:center; gap:clamp(2rem,7vw,7rem); padding:clamp(3rem,8vw,7rem); color:#fff; overflow:hidden; background:radial-gradient(circle at 12% 12%, rgba(255,255,255,.14), transparent 23%), linear-gradient(130deg, #151113, #4a0c1b 55%, #7c1734); }
+    .hero-content { max-width:650px; animation:rise .7s ease-out both; }
+    .eyebrow { display:inline-block; margin-bottom:1rem; color:var(--sand); font-size:.9rem; letter-spacing:.08em; }
+    h1 { margin:0 0 1.25rem; font-family:Georgia, 'Times New Roman', serif; font-size:clamp(3.2rem,7vw,6.2rem); line-height:1; color:var(--sand); }
+    .hero p { max-width:580px; margin:0; font-size:clamp(1.05rem,2vw,1.35rem); line-height:2; color:#f7eff0; }
+    .actions { display:flex; flex-wrap:wrap; gap:1rem; margin-top:2.2rem; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:54px; padding:0 1.7rem; border:2px solid transparent; border-radius:999px; text-decoration:none; font-weight:bold; transition:transform .2s ease, background .2s ease; }
+    .button:hover { transform:translateY(-3px); }
+    .button-primary { color:#fff; background:linear-gradient(90deg, var(--wine-light), var(--wine)); box-shadow:0 10px 25px rgba(0,0,0,.25); }
+    .button-secondary { color:var(--sand); border-color:var(--sand); }
+    .media { justify-self:center; width:min(100%,360px); animation:float 5s ease-in-out infinite; }
+    .media video { display:block; width:100%; aspect-ratio:9 / 16; object-fit:cover; border:4px solid rgba(255,255,255,.25); border-radius:2rem; box-shadow:0 24px 55px rgba(0,0,0,.42); }
+    .features { max-width:1200px; margin:auto; padding:5.5rem 1.5rem; }
+    .section-title { margin:0 0 .7rem; color:var(--wine); font-size:clamp(1.8rem,4vw,2.7rem); }
+    .section-intro { margin:0 0 2.2rem; color:#685d5f; font-size:1.1rem; }
+    .cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.3rem; }
+    .card { min-height:190px; padding:2rem; background:#fff; border:1px solid #eee4e2; border-radius:1.25rem; box-shadow:0 10px 30px rgba(52,26,31,.06); }
+    .card span { font-size:1.7rem; }
+    .card h3 { margin:1rem 0 .65rem; color:var(--wine); font-size:1.2rem; }
+    .card p { margin:0; color:#62585a; line-height:1.85; }
+    @keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:none; } }
+    @keyframes float { 50% { transform:translateY(-12px); } }
+    @media (max-width:760px) { .header-frame { height:220px; } .footer-frame { height:440px; } .hero { min-height:auto; grid-template-columns:1fr; padding:3.5rem 1.5rem; text-align:center; } .media { grid-row:1; width:min(78%,320px); } .actions { justify-content:center; } .cards { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <iframe class="header-frame" src="header.html" title="التنقل الرئيسي"></iframe>
+  <main>
+    <section class="hero" id="الرئيسية">
+      <div class="hero-content">
+        <span class="eyebrow">أناقة تُروى بتفاصيلك</span>
+        <h1>LANA.abaya</h1>
+        <p>اكتشفي عبايات تجمع بين الفخامة والرقي، بتصاميم سعودية عصرية تمنحك إطلالة استثنائية في كل مناسبة.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#المجموعة">تسوّقي الآن</a>
+          <a class="button button-secondary" href="#المميزات">اكتشفي المجموعة</a>
+        </div>
+      </div>
+      <div class="media">
+        <video autoplay muted loop playsinline aria-label="عرض عبايات لانا">
+          <source src="media/lana%20v.mp4" type="video/mp4">
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+      </div>
+    </section>
+    <section class="features" id="المجموعة">
+      <h2 class="section-title" id="المميزات">تفاصيل صُممت لأناقتك</h2>
+      <p class="section-intro">كل قطعة تُختار وتُنفذ بعناية لترافقك بثقة في يومك ومناسباتك.</p>
+      <div class="cards">
+        <article class="card"><span aria-hidden="true">✨</span><h3>جودة فاخرة</h3><p>أقمشة مختارة بعناية تمنحك أعلى درجات الراحة والأناقة.</p></article>
+        <article class="card"><span aria-hidden="true">✦</span><h3>تصاميم حصرية</h3><p>موديلات عصرية وراقية تناسب مختلف الأذواق والمناسبات.</p></article>
+        <article class="card"><span aria-hidden="true">◌</span><h3>شحن سريع</h3><p>توصيل آمن وسريع إلى جميع مناطق المملكة العربية السعودية.</p></article>
+      </div>
+    </section>
+  </main>
+  <iframe class="footer-frame" src="footer.html" title="تذييل الموقع"></iframe>
+</body>
+</html>
